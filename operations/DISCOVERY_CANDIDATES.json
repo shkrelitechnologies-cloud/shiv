@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T13:41:39.329125+00:00",
+  "updated_utc": "2026-11-28T20:29:32.858963+00:00",
   "mode": "research_and_evidence_pipeline",
   "queries_configured": 44,
   "search_pages": 120,
@@ -143,15 +143,6 @@
     "mojeek:Error",
     "mojeek:Error",
     "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error"
+    "mojeek: challenged_or_rate_limited; paused_for_run"
   ]
 }
