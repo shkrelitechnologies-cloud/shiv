@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29T17:58:19.969198+00:00",
+  "updated_utc": "2026-11-29T19:18:39.152337+00:00",
   "mode": "research_and_evidence_pipeline",
   "queries_configured": 44,
   "search_pages": 120,
@@ -132,26 +132,6 @@
     "mojeek:Error",
     "mojeek:Error",
     "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error",
-    "mojeek:Error"
+    "mojeek: challenged_or_rate_limited; paused_for_run"
   ]
 }
